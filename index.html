@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crave Finder - Discover Nearby Restaurants</title>
+    <meta name="description" content="Find the best nearby restaurants for your cravings with Crave Finder.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="glass-header">
+            <div class="logo">🍽️ CraveFinder</div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Explore</a></li>
+                    <li><a href="#">Saved</a></li>
+                    <li><a href="#">Profile</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- Hero Section -->
+        <main>
+            <section class="hero">
+                <h1>What are you craving today?</h1>
+                <p>Discover the best spots nearby tailored to your taste.</p>
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search for Sushi, Burgers, Vegan...">
+                    <button class="search-btn">Search</button>
+                </div>
+                <div class="quick-filters">
+                    <button class="filter-chip">🍣 Sushi</button>
+                    <button class="filter-chip">🍔 Burgers</button>
+                    <button class="filter-chip">🌱 Vegan</button>
+                    <button class="filter-chip">🍕 Pizza</button>
+                    <button class="filter-chip">☕ Cafe</button>
+                </div>
+            </section>
+            <!-- Results Section -->
+            <section class="results">
+                <h2>Trending Nearby</h2>
+                <div class="restaurant-grid" id="restaurantGrid">
+                    <!-- Cards will be injected by app.js -->
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
